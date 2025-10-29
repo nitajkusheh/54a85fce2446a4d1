@@ -1,0 +1,8 @@
+Video URL:
+https://nitajkusheh.github.io/player/?list=https://raw.githubusercontent.com/nitajkusheh/54a85fce2446a4d1/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://nitajkusheh.github.io/player/?list=https://raw.githubusercontent.com/nitajkusheh/54a85fce2446a4d1/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Thumbnail URL:
+https://i.ibb.co/yc1jV4Bz/Toonworld4all-Pokemon-S16-E18-The-Pokemon-harbor-patrol-720p-HEVC-10bit-JIO-WEB-DL-Multi-Audio-thumb.jpg
